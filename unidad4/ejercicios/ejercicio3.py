@@ -1,0 +1,7 @@
+texto=input("¿cuantos boletos necesitas?")
+try:
+    cantidad=int(texto)
+    print(f"Boletos solicitados: {cantidad}")
+except ValueError:
+    print(f"Escribe un numero entero")
+print("fin del registro")
